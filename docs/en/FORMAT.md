@@ -1,4 +1,4 @@
-# Corvus Extractor 1.0.0 — Output format
+# Corvus Extractor 1.0.1 — Output format
 
 This document describes the folders and files Corvus Extractor creates when it downloads a course (format `1`). The format is meant to be read by people and by any application, such as [Corvus](../../README.en.md).
 
@@ -109,7 +109,7 @@ nested:
 ```yaml
 type: "course"
 format: 1
-version: "1.0.0"
+version: "1.0.1"
 id: "bb-prg101-k2m8q4zt"
 name: "Introduction to Programming"
 code: "PRG101"

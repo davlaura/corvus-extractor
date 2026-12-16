@@ -1,4 +1,4 @@
-# Corvus Extractor 1.0.0 — Architecture
+# Corvus Extractor 1.0.1 — Architecture
 
 How the extension is built: what it does, what it does not do, what it relies on and where its limits are. The download output is described in [FORMAT.md](FORMAT.md).
 

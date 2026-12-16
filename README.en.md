@@ -4,7 +4,7 @@
 
 **Download your Blackboard courses and keep them with you, offline.**
 
-![Version](https://img.shields.io/badge/version-1.0.0-6a5cff)
+![Version](https://img.shields.io/badge/version-1.0.1-6a5cff)
 ![Google Chrome](https://img.shields.io/badge/Google%20Chrome-Manifest%20V3-4285F4?logo=googlechrome&logoColor=white)
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue)
 

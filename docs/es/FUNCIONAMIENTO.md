@@ -1,4 +1,4 @@
-# Corvus Extractor 1.0.0 — Funcionamiento interno
+# Corvus Extractor 1.0.1 — Funcionamiento interno
 
 Cómo está construida la extensión: qué hace, qué no hace, en qué se apoya y cuáles son sus límites. El resultado de la descarga se describe en [FORMATO.md](FORMATO.md).
 

@@ -170,7 +170,7 @@ if (!globalThis.CorvusLib) {
               if (!rows.length) break;
               out += '\n\n';
               rows.forEach((tr, ri) => {
-                const cells = [...tr.children].map((c) => conv(c).trim().replace(/\|/g, '\\|').replace(/\s*\n+\s*/g, ' '));
+                const cells = [...tr.children].map((c) => conv(c).trim().replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/\s*\n+\s*/g, ' '));
                 out += `| ${cells.join(' | ')} |\n`;
                 if (ri === 0) out += `|${cells.map(() => ' --- ').join('|')}|\n`;
               });

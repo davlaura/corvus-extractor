@@ -4,7 +4,7 @@
 
 **Descarga tus cursos de Blackboard y tenlos siempre contigo, sin conexión.**
 
-![Versión](https://img.shields.io/badge/versi%C3%B3n-1.0.0-6a5cff)
+![Versión](https://img.shields.io/badge/versi%C3%B3n-1.0.1-6a5cff)
 ![Google Chrome](https://img.shields.io/badge/Google%20Chrome-Manifest%20V3-4285F4?logo=googlechrome&logoColor=white)
 ![Licencia](https://img.shields.io/badge/licencia-Apache%202.0-blue)
 
