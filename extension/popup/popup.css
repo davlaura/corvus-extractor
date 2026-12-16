@@ -1,0 +1,43 @@
+/* Corvus Extractor popup — dark theme, 4/8/12 px spacing rhythm. */
+:root { color-scheme: dark; --bg: #1b1b21; --card: #24242c; --line: #33333d; --soft: #2c2c35; --text: #e9e9ef; --muted: #9a9aa8; --faint: #8a8a96; --accent: #6a5cff; --link: #a99fff; --warn: #ffd479; }
+* { box-sizing: border-box; }
+body { width: 330px; margin: 0; padding: 14px; font: 13px/1.45 system-ui, sans-serif; color: var(--text); background: var(--bg); }
+header { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; font-size: 14px; font-weight: 700; }
+.logo { width: 22px; height: 22px; border-radius: 6px; background: var(--accent); display: grid; place-items: center; font-size: 12px; color: #fff; }
+a { color: var(--link); cursor: pointer; text-decoration: none; white-space: nowrap; }
+
+/* Cards */
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.card.alert { border-color: #8a6a1f; background: #2b2618; }
+.eyebrow { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.title { margin: 2px 0 0; font-size: 17px; font-weight: 700; }
+.desc { margin: 4px 0 0; font-size: 12px; color: var(--muted); }
+.divider { height: 1px; margin: 12px 0; background: var(--line); }
+.note { margin: 8px 0 0; font-size: 12px; color: #c9c9d3; }
+.note b { color: var(--warn); }
+button { width: 100%; margin-top: 12px; padding: 10px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font: 600 13px system-ui, sans-serif; cursor: pointer; }
+button:hover { background: #7b6eff; }
+button:disabled { opacity: .6; cursor: default; }
+
+/* Collapsible toggles: ▸ collapsed, ▾ expanded */
+.toggle { display: inline-block; font-size: 12px; font-weight: 600; color: var(--link); }
+.toggle:hover { color: #c3bbff; }
+.toggle.warn { color: var(--warn); }
+.toggle.warn:hover { color: #ffe3a3; }
+.toggle + .desc { margin-top: 2px; }
+
+/* Options */
+.opt { display: flex; gap: 8px; align-items: flex-start; margin-top: 10px; font-size: 12px; color: #c9c9d3; cursor: pointer; }
+.opt input { margin-top: 2px; accent-color: var(--accent); }
+.fine { margin: 4px 0 0 24px; font-size: 11px; color: var(--faint); }
+.fine.flush { margin-left: 0; margin-top: 10px; }
+
+/* Recordings list */
+.list { max-height: 160px; overflow: auto; margin: 8px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.list li { display: flex; justify-content: space-between; padding: 5px 2px; border-bottom: 1px solid var(--soft); font-size: 12px; }
+.list li span:last-child { color: var(--muted); }
+
+/* Preview progress */
+.pbar { height: 6px; margin-top: 8px; border-radius: 3px; overflow: hidden; background: #2a2a35; }
+.pbar i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .3s; }
+.muted { font-size: 12px; color: var(--muted); }

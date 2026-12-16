@@ -1,0 +1,458 @@
+{
+  "extName": {
+    "message": "Corvus Extractor"
+  },
+  "extDescription": {
+    "message": "Descarga cursos de Blackboard (contenido, anuncios y clases grabadas) como carpetas listas para usar sin conexión."
+  },
+  "dirGeneral": {
+    "message": "general"
+  },
+  "dirWeek": {
+    "message": "semana"
+  },
+  "dirUnit": {
+    "message": "unidad"
+  },
+  "dirFolder": {
+    "message": "carpeta"
+  },
+  "dirPage": {
+    "message": "pagina"
+  },
+  "dirAnnouncements": {
+    "message": "anuncios"
+  },
+  "dirInstructors": {
+    "message": "profesores"
+  },
+  "dirLecture": {
+    "message": "clase-principal"
+  },
+  "dirSupportSession": {
+    "message": "asesoria"
+  },
+  "dirTutoring": {
+    "message": "tutoria"
+  },
+  "dirUnclassified": {
+    "message": "sin-clasificar"
+  },
+  "dirExtras": {
+    "message": "extras"
+  },
+  "fileCourse": {
+    "message": "curso.md"
+  },
+  "fileWeek": {
+    "message": "semana.md"
+  },
+  "fileFolder": {
+    "message": "carpeta.md"
+  },
+  "fileAnnouncement": {
+    "message": "anuncio.md"
+  },
+  "fileAnnouncementIndex": {
+    "message": "anuncios.md"
+  },
+  "fileLinks": {
+    "message": "enlaces.md"
+  },
+  "fileInstructor": {
+    "message": "profesor.md"
+  },
+  "fileRecording": {
+    "message": "clase.md"
+  },
+  "fileTranscript": {
+    "message": "transcripcion"
+  },
+  "filePhoto": {
+    "message": "foto"
+  },
+  "mdAnnouncements": {
+    "message": "Anuncios"
+  },
+  "mdDate": {
+    "message": "Fecha"
+  },
+  "mdTitle": {
+    "message": "Título"
+  },
+  "mdFolder": {
+    "message": "Carpeta"
+  },
+  "mdLinks": {
+    "message": "Enlaces"
+  },
+  "mdNotes": {
+    "message": "Notas"
+  },
+  "fileUnavailable": {
+    "message": "(archivo no disponible)"
+  },
+  "untitled": {
+    "message": "Sin título"
+  },
+  "announcementUntitled": {
+    "message": "Anuncio"
+  },
+  "embeddedFile": {
+    "message": "archivo incrustado"
+  },
+  "photoOf": {
+    "message": "Foto de $1"
+  },
+  "btnDownload": {
+    "message": "Descargar"
+  },
+  "btnCancel": {
+    "message": "Cancelar descarga"
+  },
+  "btnClose": {
+    "message": "Cerrar"
+  },
+  "btnShowFolder": {
+    "message": "Mostrar en carpeta"
+  },
+  "panelPreparing": {
+    "message": "Preparando…"
+  },
+  "panelProgress": {
+    "message": "$1%  ·  $2 de $3"
+  },
+  "panelEtaMinutes": {
+    "message": "faltan ~$1 min"
+  },
+  "panelEtaSeconds": {
+    "message": "faltan ~$1 s"
+  },
+  "courseTitle": {
+    "message": "Corvus Extractor · Contenido del curso"
+  },
+  "runCourse": {
+    "message": "contenido del curso"
+  },
+  "courseReading": {
+    "message": "Leyendo el curso…"
+  },
+  "courseReadingCount": {
+    "message": "Leyendo el curso… ($1 elementos)"
+  },
+  "courseReadingInstructors": {
+    "message": "Leyendo profesores…"
+  },
+  "courseReadingAnnouncements": {
+    "message": "Leyendo anuncios…"
+  },
+  "courseRateLimited": {
+    "message": "Blackboard pidió ir más despacio: esperando $1 s…"
+  },
+  "courseDownloading": {
+    "message": "Descargando archivos…"
+  },
+  "courseSaving": {
+    "message": "Guardando textos…"
+  },
+  "courseCancelled": {
+    "message": "Descarga cancelada. Los archivos ya descargados se conservan."
+  },
+  "courseDone": {
+    "message": "✔ Contenido descargado en Descargas/$1/"
+  },
+  "repInstructors": {
+    "message": "Profesores: $1 (fotos: $2)"
+  },
+  "repUnitsWeeks": {
+    "message": "Unidades: $1 · Semanas: $2"
+  },
+  "repContent": {
+    "message": "Páginas de texto: $1 · Anuncios: $2 · Archivos: $3"
+  },
+  "repTexts": {
+    "message": "Fichas de texto (.md) actualizadas: $1"
+  },
+  "repLight": {
+    "message": "Descarga ligera: se omitieron las imágenes complementarias."
+  },
+  "repAutoPaused": {
+    "message": "Blackboard pidió ir más despacio: se activó la descarga pausada."
+  },
+  "repPaused": {
+    "message": "Descarga pausada activada."
+  },
+  "repIgnored": {
+    "message": "Ignorados (evaluaciones, foros, herramientas): $1"
+  },
+  "repWarnings": {
+    "message": "Avisos ($1)"
+  },
+  "repNoWarnings": {
+    "message": "Sin avisos."
+  },
+  "recordingsSeparateTitle": {
+    "message": "⚠ Tus clases grabadas se descargan en un segundo paso"
+  },
+  "recordingsStep1": {
+    "message": "Abre tus clases grabadas"
+  },
+  "recordingsStep1Hint": {
+    "message": "(ej.: Launch Class)"
+  },
+  "recordingsStep2": {
+    "message": "Abre la lista de grabaciones"
+  },
+  "recordingsStep2Hint": {
+    "message": "(ej.: Clase principal › Grabaciones)"
+  },
+  "stepPressIcon": {
+    "message": "Pulsa el ícono de la extensión"
+  },
+  "stepPressIconHint": {
+    "message": "(arriba a la derecha)"
+  },
+  "warnInstructors": {
+    "message": "Profesores: no se pudieron leer ($1)"
+  },
+  "warnPage": {
+    "message": "Página \"$1\": $2"
+  },
+  "warnItem": {
+    "message": "\"$1\": no se pudo leer ($2)"
+  },
+  "warnAnnouncements": {
+    "message": "Anuncios: no se pudieron leer ($1)"
+  },
+  "warnWebLink": {
+    "message": "Enlace \"$1\": no es un archivo descargable (queda en $2)"
+  },
+  "warnSave": {
+    "message": "$1: no se pudo guardar ($2)"
+  },
+  "warnVideo": {
+    "message": "$1: no se pudo descargar el video ($2)"
+  },
+  "warnNoVideo": {
+    "message": "$1: Class no tiene video de esta grabación (solo se guardó la transcripción)"
+  },
+  "warnTranscript": {
+    "message": "$1: no se pudo descargar la transcripción ($2)"
+  },
+  "warnNoTranscript": {
+    "message": "$1: sin transcripción"
+  },
+  "errGeneric": {
+    "message": "Error: $1"
+  },
+  "errNoCourse": {
+    "message": "Abre la página de un curso de Blackboard."
+  },
+  "errNoResponse": {
+    "message": "sin respuesta de la extensión"
+  },
+  "errHtmlInsteadOfFile": {
+    "message": "el servidor devolvió una página, no el archivo"
+  },
+  "errNoPhotoUrl": {
+    "message": "sin dirección de foto"
+  },
+  "errNotAnImage": {
+    "message": "no es una imagen"
+  },
+  "errInvalidJob": {
+    "message": "solicitud no válida"
+  },
+  "errInvalidUrl": {
+    "message": "dirección no válida"
+  },
+  "errInterrupted": {
+    "message": "interrumpida"
+  },
+  "zoneDefault": {
+    "message": "Clase principal"
+  },
+  "recTitle": {
+    "message": "Corvus Extractor · Grabaciones de $1"
+  },
+  "runRecordings": {
+    "message": "grabaciones de $1"
+  },
+  "recReadingList": {
+    "message": "Leyendo la lista de grabaciones…"
+  },
+  "recCancelling": {
+    "message": "Cancelando… se detiene la grabación en curso."
+  },
+  "recNone": {
+    "message": "No hay grabaciones en esta zona."
+  },
+  "recItemLabel": {
+    "message": "Semana $1 · $2 $3 · $4"
+  },
+  "recDownloading": {
+    "message": "Descargando grabaciones de $1…"
+  },
+  "recCancelled": {
+    "message": "Descarga cancelada. Se conservan $1 de $2 grabaciones."
+  },
+  "recDone": {
+    "message": "✔ Grabaciones de $1 descargadas en Descargas/$2/"
+  },
+  "recDownloadedCount": {
+    "message": "Se descargaron $1 grabaciones"
+  },
+  "recListItem": {
+    "message": "Semana $1 · $2 · $3"
+  },
+  "recAutoPaused": {
+    "message": "Class pidió ir más despacio: se activó la descarga pausada."
+  },
+  "moreRecordingsTitle": {
+    "message": "¿Tienes más clases grabadas?"
+  },
+  "moreRecordingsHint": {
+    "message": "(ej.: Asesoría)"
+  },
+  "moreRecordingsStep1": {
+    "message": "Abre esa zona en Class"
+  },
+  "moreRecordingsStep2": {
+    "message": "Abre su lista de grabaciones"
+  },
+  "popCourseDetected": {
+    "message": "Curso detectado"
+  },
+  "popCourseIncludes": {
+    "message": "Incluye páginas, archivos, sílabo, profesores y anuncios."
+  },
+  "popCustomize": {
+    "message": "Personaliza tu descarga"
+  },
+  "optLight": {
+    "message": "Descarga ligera"
+  },
+  "optLightHint": {
+    "message": "Solo el contenido principal (se omiten las imágenes complementarias)."
+  },
+  "optPaused": {
+    "message": "Descarga pausada"
+  },
+  "optPausedHint": {
+    "message": "Agrega una breve pausa entre descargas para evitar restricciones de uso. Puede tardar un poco más."
+  },
+  "popStarting": {
+    "message": "Iniciando…"
+  },
+  "popStartFailed": {
+    "message": "No se pudo iniciar"
+  },
+  "popRunningEyebrow": {
+    "message": "En curso"
+  },
+  "popRunningTitle": {
+    "message": "Descargando $1"
+  },
+  "popRunningHint": {
+    "message": "El avance y el botón para cancelar están en el panel de la página (abajo a la derecha)."
+  },
+  "popStuck": {
+    "message": "¿Se quedó trabado?"
+  },
+  "popRelease": {
+    "message": "Liberar"
+  },
+  "popClassifying": {
+    "message": "Clasificando grabaciones…"
+  },
+  "popClassifyingCount": {
+    "message": "Clasificando grabaciones… $1 de $2"
+  },
+  "popReadFailed": {
+    "message": "No se pudieron leer las grabaciones"
+  },
+  "popReadFailedHint": {
+    "message": "$1. Recarga Class y prueba otra vez."
+  },
+  "popRecordingsOf": {
+    "message": "Grabaciones de"
+  },
+  "popDetectedOne": {
+    "message": "Se detectó 1 grabación"
+  },
+  "popDetectedOther": {
+    "message": "Se detectaron $1 grabaciones"
+  },
+  "popSkippedOne": {
+    "message": "Se omite 1 grabación de menos de 5 minutos (pruebas o cortes)."
+  },
+  "popSkippedOther": {
+    "message": "Se omiten $1 grabaciones de menos de 5 minutos (pruebas o cortes)."
+  },
+  "popWeekDate": {
+    "message": "Semana $1 · $2"
+  },
+  "popNoRecordings": {
+    "message": "Esta zona no tiene grabaciones disponibles."
+  },
+  "kindLecture": {
+    "message": "Clase"
+  },
+  "kindSupport": {
+    "message": "Asesoría"
+  },
+  "kindTutoring": {
+    "message": "Tutoría"
+  },
+  "kindUnclassified": {
+    "message": "Sin clasificar"
+  },
+  "count_lecture_one": {
+    "message": "1 clase"
+  },
+  "count_lecture_other": {
+    "message": "$1 clases"
+  },
+  "count_support_session_one": {
+    "message": "1 asesoría"
+  },
+  "count_support_session_other": {
+    "message": "$1 asesorías"
+  },
+  "count_tutoring_one": {
+    "message": "1 tutoría"
+  },
+  "count_tutoring_other": {
+    "message": "$1 tutorías"
+  },
+  "count_unclassified_one": {
+    "message": "1 sin clasificar"
+  },
+  "count_unclassified_other": {
+    "message": "$1 sin clasificar"
+  },
+  "popPickZone": {
+    "message": "Elige una zona"
+  },
+  "popPickZoneHint": {
+    "message": "Entra a una zona (por ejemplo, Clase principal) y vuelve a pulsar el ícono de la extensión."
+  },
+  "popLoading": {
+    "message": "Cargando…"
+  },
+  "popLoadingHint": {
+    "message": "Espera unos segundos y vuelve a pulsar el ícono de la extensión."
+  },
+  "popContentFirst": {
+    "message": "Falta el contenido"
+  },
+  "popContentFirstHint": {
+    "message": "Primero descarga el contenido del curso desde la página del curso en Blackboard."
+  },
+  "popOpenCourse": {
+    "message": "Abre un curso"
+  },
+  "popOpenCourseHint": {
+    "message": "Entra a un curso en Blackboard y vuelve a pulsar el ícono de la extensión."
+  }
+}

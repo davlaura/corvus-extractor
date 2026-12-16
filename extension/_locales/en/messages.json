@@ -1,0 +1,458 @@
+{
+  "extName": {
+    "message": "Corvus Extractor"
+  },
+  "extDescription": {
+    "message": "Downloads Blackboard courses (content, announcements and recorded classes) as folders ready for offline use."
+  },
+  "dirGeneral": {
+    "message": "general"
+  },
+  "dirWeek": {
+    "message": "week"
+  },
+  "dirUnit": {
+    "message": "unit"
+  },
+  "dirFolder": {
+    "message": "folder"
+  },
+  "dirPage": {
+    "message": "page"
+  },
+  "dirAnnouncements": {
+    "message": "announcements"
+  },
+  "dirInstructors": {
+    "message": "instructors"
+  },
+  "dirLecture": {
+    "message": "lecture"
+  },
+  "dirSupportSession": {
+    "message": "support-session"
+  },
+  "dirTutoring": {
+    "message": "tutoring"
+  },
+  "dirUnclassified": {
+    "message": "unclassified"
+  },
+  "dirExtras": {
+    "message": "extras"
+  },
+  "fileCourse": {
+    "message": "course.md"
+  },
+  "fileWeek": {
+    "message": "week.md"
+  },
+  "fileFolder": {
+    "message": "folder.md"
+  },
+  "fileAnnouncement": {
+    "message": "announcement.md"
+  },
+  "fileAnnouncementIndex": {
+    "message": "announcements.md"
+  },
+  "fileLinks": {
+    "message": "links.md"
+  },
+  "fileInstructor": {
+    "message": "instructor.md"
+  },
+  "fileRecording": {
+    "message": "recording.md"
+  },
+  "fileTranscript": {
+    "message": "transcript"
+  },
+  "filePhoto": {
+    "message": "photo"
+  },
+  "mdAnnouncements": {
+    "message": "Announcements"
+  },
+  "mdDate": {
+    "message": "Date"
+  },
+  "mdTitle": {
+    "message": "Title"
+  },
+  "mdFolder": {
+    "message": "Folder"
+  },
+  "mdLinks": {
+    "message": "Links"
+  },
+  "mdNotes": {
+    "message": "Notes"
+  },
+  "fileUnavailable": {
+    "message": "(file unavailable)"
+  },
+  "untitled": {
+    "message": "Untitled"
+  },
+  "announcementUntitled": {
+    "message": "Announcement"
+  },
+  "embeddedFile": {
+    "message": "embedded file"
+  },
+  "photoOf": {
+    "message": "Photo of $1"
+  },
+  "btnDownload": {
+    "message": "Download"
+  },
+  "btnCancel": {
+    "message": "Cancel download"
+  },
+  "btnClose": {
+    "message": "Close"
+  },
+  "btnShowFolder": {
+    "message": "Show in folder"
+  },
+  "panelPreparing": {
+    "message": "Preparing…"
+  },
+  "panelProgress": {
+    "message": "$1%  ·  $2 of $3"
+  },
+  "panelEtaMinutes": {
+    "message": "~$1 min left"
+  },
+  "panelEtaSeconds": {
+    "message": "~$1 s left"
+  },
+  "courseTitle": {
+    "message": "Corvus Extractor · Course content"
+  },
+  "runCourse": {
+    "message": "course content"
+  },
+  "courseReading": {
+    "message": "Reading the course…"
+  },
+  "courseReadingCount": {
+    "message": "Reading the course… ($1 items)"
+  },
+  "courseReadingInstructors": {
+    "message": "Reading instructors…"
+  },
+  "courseReadingAnnouncements": {
+    "message": "Reading announcements…"
+  },
+  "courseRateLimited": {
+    "message": "Blackboard asked to slow down: waiting $1 s…"
+  },
+  "courseDownloading": {
+    "message": "Downloading files…"
+  },
+  "courseSaving": {
+    "message": "Saving texts…"
+  },
+  "courseCancelled": {
+    "message": "Download cancelled. Files already downloaded are kept."
+  },
+  "courseDone": {
+    "message": "✔ Content downloaded to Downloads/$1/"
+  },
+  "repInstructors": {
+    "message": "Instructors: $1 (photos: $2)"
+  },
+  "repUnitsWeeks": {
+    "message": "Units: $1 · Weeks: $2"
+  },
+  "repContent": {
+    "message": "Text pages: $1 · Announcements: $2 · Files: $3"
+  },
+  "repTexts": {
+    "message": "Text files (.md) updated: $1"
+  },
+  "repLight": {
+    "message": "Light download: complementary images were skipped."
+  },
+  "repAutoPaused": {
+    "message": "Blackboard asked to slow down: paced download was turned on."
+  },
+  "repPaused": {
+    "message": "Paced download on."
+  },
+  "repIgnored": {
+    "message": "Skipped (assessments, forums, tools): $1"
+  },
+  "repWarnings": {
+    "message": "Warnings ($1)"
+  },
+  "repNoWarnings": {
+    "message": "No warnings."
+  },
+  "recordingsSeparateTitle": {
+    "message": "⚠ Your recorded classes are downloaded in a second step"
+  },
+  "recordingsStep1": {
+    "message": "Open your recorded classes"
+  },
+  "recordingsStep1Hint": {
+    "message": "(e.g. Launch Class)"
+  },
+  "recordingsStep2": {
+    "message": "Open the list of recordings"
+  },
+  "recordingsStep2Hint": {
+    "message": "(e.g. Main class › Recordings)"
+  },
+  "stepPressIcon": {
+    "message": "Click the extension icon"
+  },
+  "stepPressIconHint": {
+    "message": "(top right)"
+  },
+  "warnInstructors": {
+    "message": "Instructors: could not be read ($1)"
+  },
+  "warnPage": {
+    "message": "Page \"$1\": $2"
+  },
+  "warnItem": {
+    "message": "\"$1\": could not be read ($2)"
+  },
+  "warnAnnouncements": {
+    "message": "Announcements: could not be read ($1)"
+  },
+  "warnWebLink": {
+    "message": "Link \"$1\": not a downloadable file (kept in $2)"
+  },
+  "warnSave": {
+    "message": "$1: could not be saved ($2)"
+  },
+  "warnVideo": {
+    "message": "$1: the video could not be downloaded ($2)"
+  },
+  "warnNoVideo": {
+    "message": "$1: Class has no video for this recording (only the transcript was saved)"
+  },
+  "warnTranscript": {
+    "message": "$1: the transcript could not be downloaded ($2)"
+  },
+  "warnNoTranscript": {
+    "message": "$1: no transcript"
+  },
+  "errGeneric": {
+    "message": "Error: $1"
+  },
+  "errNoCourse": {
+    "message": "Open a Blackboard course page."
+  },
+  "errNoResponse": {
+    "message": "no response from the extension"
+  },
+  "errHtmlInsteadOfFile": {
+    "message": "the server returned a page, not the file"
+  },
+  "errNoPhotoUrl": {
+    "message": "no photo address"
+  },
+  "errNotAnImage": {
+    "message": "not an image"
+  },
+  "errInvalidJob": {
+    "message": "invalid request"
+  },
+  "errInvalidUrl": {
+    "message": "invalid address"
+  },
+  "errInterrupted": {
+    "message": "interrupted"
+  },
+  "zoneDefault": {
+    "message": "Main class"
+  },
+  "recTitle": {
+    "message": "Corvus Extractor · Recordings of $1"
+  },
+  "runRecordings": {
+    "message": "recordings of $1"
+  },
+  "recReadingList": {
+    "message": "Reading the list of recordings…"
+  },
+  "recCancelling": {
+    "message": "Cancelling… stopping the current recording."
+  },
+  "recNone": {
+    "message": "There are no recordings in this zone."
+  },
+  "recItemLabel": {
+    "message": "Week $1 · $2 $3 · $4"
+  },
+  "recDownloading": {
+    "message": "Downloading recordings of $1…"
+  },
+  "recCancelled": {
+    "message": "Download cancelled. $1 of $2 recordings were kept."
+  },
+  "recDone": {
+    "message": "✔ Recordings of $1 downloaded to Downloads/$2/"
+  },
+  "recDownloadedCount": {
+    "message": "$1 recordings downloaded"
+  },
+  "recListItem": {
+    "message": "Week $1 · $2 · $3"
+  },
+  "recAutoPaused": {
+    "message": "Class asked to slow down: paced download was turned on."
+  },
+  "moreRecordingsTitle": {
+    "message": "More recorded classes?"
+  },
+  "moreRecordingsHint": {
+    "message": "(e.g. Support session)"
+  },
+  "moreRecordingsStep1": {
+    "message": "Open that zone in Class"
+  },
+  "moreRecordingsStep2": {
+    "message": "Open its list of recordings"
+  },
+  "popCourseDetected": {
+    "message": "Course detected"
+  },
+  "popCourseIncludes": {
+    "message": "Includes pages, files, syllabus, instructors and announcements."
+  },
+  "popCustomize": {
+    "message": "Customize your download"
+  },
+  "optLight": {
+    "message": "Light download"
+  },
+  "optLightHint": {
+    "message": "Main content only (complementary images are skipped)."
+  },
+  "optPaused": {
+    "message": "Paced download"
+  },
+  "optPausedHint": {
+    "message": "Adds a short pause between downloads to avoid usage limits. It may take a little longer."
+  },
+  "popStarting": {
+    "message": "Starting…"
+  },
+  "popStartFailed": {
+    "message": "Could not start"
+  },
+  "popRunningEyebrow": {
+    "message": "In progress"
+  },
+  "popRunningTitle": {
+    "message": "Downloading $1"
+  },
+  "popRunningHint": {
+    "message": "Progress and the cancel button are in the page panel (bottom right)."
+  },
+  "popStuck": {
+    "message": "Stuck?"
+  },
+  "popRelease": {
+    "message": "Release"
+  },
+  "popClassifying": {
+    "message": "Classifying recordings…"
+  },
+  "popClassifyingCount": {
+    "message": "Classifying recordings… $1 of $2"
+  },
+  "popReadFailed": {
+    "message": "Could not read the recordings"
+  },
+  "popReadFailedHint": {
+    "message": "$1. Reload Class and try again."
+  },
+  "popRecordingsOf": {
+    "message": "Recordings of"
+  },
+  "popDetectedOne": {
+    "message": "1 recording found"
+  },
+  "popDetectedOther": {
+    "message": "$1 recordings found"
+  },
+  "popSkippedOne": {
+    "message": "1 recording under 5 minutes is skipped (tests or dropped calls)."
+  },
+  "popSkippedOther": {
+    "message": "$1 recordings under 5 minutes are skipped (tests or dropped calls)."
+  },
+  "popWeekDate": {
+    "message": "Week $1 · $2"
+  },
+  "popNoRecordings": {
+    "message": "This zone has no recordings available."
+  },
+  "kindLecture": {
+    "message": "Lecture"
+  },
+  "kindSupport": {
+    "message": "Support"
+  },
+  "kindTutoring": {
+    "message": "Tutoring"
+  },
+  "kindUnclassified": {
+    "message": "Unclassified"
+  },
+  "count_lecture_one": {
+    "message": "1 lecture"
+  },
+  "count_lecture_other": {
+    "message": "$1 lectures"
+  },
+  "count_support_session_one": {
+    "message": "1 support session"
+  },
+  "count_support_session_other": {
+    "message": "$1 support sessions"
+  },
+  "count_tutoring_one": {
+    "message": "1 tutoring session"
+  },
+  "count_tutoring_other": {
+    "message": "$1 tutoring sessions"
+  },
+  "count_unclassified_one": {
+    "message": "1 unclassified"
+  },
+  "count_unclassified_other": {
+    "message": "$1 unclassified"
+  },
+  "popPickZone": {
+    "message": "Pick a zone"
+  },
+  "popPickZoneHint": {
+    "message": "Open a zone (for example, Main class) and click the extension icon again."
+  },
+  "popLoading": {
+    "message": "Loading…"
+  },
+  "popLoadingHint": {
+    "message": "Wait a few seconds and click the extension icon again."
+  },
+  "popContentFirst": {
+    "message": "Content missing"
+  },
+  "popContentFirstHint": {
+    "message": "First download the course content from the course page in Blackboard."
+  },
+  "popOpenCourse": {
+    "message": "Open a course"
+  },
+  "popOpenCourseHint": {
+    "message": "Open a course in Blackboard and click the extension icon again."
+  }
+}
